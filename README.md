@@ -1,15 +1,11 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/copperplate-signal.svg" width="444" alt="Adibayu Luthfiansyah Setyawan — Morn1ngst4r" />
+  <img src="./assets/copperplate-portrait.gif" width="317" alt="Computational intaglio portrait of Adibayu Luthfiansyah Setyawan" />
+</p>
 
-<table>
-<tr>
-<td><img src="./adiba-ascii.svg?v=2" width="370" alt="Adibayu Luthfiansyah — ASCII portrait" /></td>
-<td><img src="./info-card.svg?v=2" width="490" alt="Adibayu Luthfiansyah — experience, stack, highlights" /></td>
-</tr>
-</table>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adibayuluthfiansyah/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.adibayuluthfiansyah.dev)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/adibayuluthfiansyah)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adibayuluthfiansyah@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://adibayuluthfiansyah.dev"><img src="./assets/banner-portfolio.svg" width="172" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/adibayuluthfiansyah/"><img src="./assets/banner-linkedin.svg" width="172" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/adibayuluthfiansyah"><img src="./assets/banner-instagram.svg" width="172" alt="Instagram" /></a>
+  <a href="mailto:adibayuluthfiansyah@gmail.com"><img src="./assets/banner-email.svg" width="172" alt="Email" /></a>
+</p>
