@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" data-gh-theme="dark" data-viewport="desktop">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MORN1NGST4R — Final Production README Preview (Copperplate Signal)</title>
+<style>
+  :root {
+    --ui-bg: #070a0f;
+    --ui-surface: #0f151e;
+    --ui-border: #1e2a38;
+    --ui-text: #f2ece1;
+    --ui-muted: #8596a8;
+    --ui-copper: #e07a47;
+    --mono: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  html[data-gh-theme="dark"] {
+    --gh-canvas: #0d1117;
+    --gh-subtle: #161b22;
+    --gh-border: #30363d;
+    --gh-fg: #e6edf3;
+    --gh-muted: #8d96a0;
+  }
+  html[data-gh-theme="light"] {
+    --gh-canvas: #ffffff;
+    --gh-subtle: #f6f8fa;
+    --gh-border: #d0d7de;
+    --gh-fg: #1f2328;
+    --gh-muted: #656d76;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ui-bg);
+    color: var(--ui-text);
+    font-family: var(--sans);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(7, 10, 15, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--ui-border);
+    padding: 12px 24px;
+    display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+  }
+  .brand-title { font-family: var(--mono); font-size: 13px; font-weight: 700; letter-spacing: 0.04em; }
+  .brand-sub { font-family: var(--mono); font-size: 11px; color: var(--ui-copper); margin-left: 10px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .seg { display: inline-flex; border: 1px solid var(--ui-border); background: var(--ui-surface); padding: 2px; }
+  .seg button {
+    border: 0; background: transparent; color: var(--ui-muted);
+    font-family: var(--mono); font-size: 11px; padding: 6px 11px; cursor: pointer;
+  }
+  .seg button.active { background: var(--ui-text); color: #070a0f; font-weight: 600; }
+  .replay-btn {
+    font-family: var(--mono); font-size: 11px; background: transparent; color: var(--ui-copper);
+    border: 1px solid rgba(224, 122, 71, 0.5); padding: 6px 11px; cursor: pointer; text-decoration: none;
+  }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 32px 24px 72px; }
+
+  /* Exact GitHub Profile Shell */
+  .gh-frame {
+    background: var(--gh-canvas); color: var(--gh-fg);
+    border: 1px solid var(--gh-border); border-radius: 6px;
+    overflow: hidden; margin: 0 auto; transition: max-width 0.2s ease;
+  }
+  html[data-viewport="mobile"] .gh-frame { max-width: 390px; }
+  .gh-header-bar {
+    background: var(--gh-subtle); border-bottom: 1px solid var(--gh-border);
+    padding: 9px 16px; font-family: var(--mono); font-size: 11.5px; color: var(--gh-muted);
+    display: flex; justify-content: space-between;
+  }
+  .gh-body { display: grid; grid-template-columns: 256px minmax(0, 1fr); gap: 24px; padding: 24px; }
+  html[data-viewport="mobile"] .gh-body { grid-template-columns: 1fr; padding: 14px; gap: 14px; }
+  .gh-avatar {
+    width: 100%; max-width: 236px; aspect-ratio: 1; border-radius: 50%;
+    border: 1px solid var(--gh-border); object-fit: cover; object-position: top;
+    background: #0d1117; display: block; margin-bottom: 12px;
+  }
+  html[data-viewport="mobile"] .gh-sidebar { display: flex; gap: 12px; align-items: center; }
+  html[data-viewport="mobile"] .gh-avatar { width: 58px; height: 58px; margin-bottom: 0; flex-shrink: 0; }
+  .gh-name { font-size: 19px; font-weight: 600; line-height: 1.25; }
+  .gh-handle { font-size: 15px; color: var(--gh-muted); margin-bottom: 6px; }
+  .gh-bio { font-size: 13px; margin: 0; color: var(--gh-muted); }
+
+  .gh-readme-box {
+    border: 1px solid var(--gh-border); border-radius: 6px;
+    overflow: hidden; background: var(--gh-canvas); max-width: 896px;
+  }
+  .gh-readme-head {
+    padding: 9px 16px; font-family: var(--mono); font-size: 12px; color: var(--gh-muted);
+    border-bottom: 1px solid var(--gh-border);
+  }
+  /* Faithful GitHub .markdown-body rendering of exact production README.md HTML */
+  .markdown-body { padding: 24px; }
+  html[data-viewport="mobile"] .markdown-body { padding: 12px; }
+  .markdown-body p[align="center"] {
+    text-align: center;
+    margin: 0 0 14px;
+    line-height: 0;
+  }
+  .markdown-body p[align="center"]:last-child { margin-bottom: 0; }
+  .markdown-body img {
+    max-width: 100%;
+    height: auto;
+    display: inline-block;
+    vertical-align: middle;
+    margin: 3px 2px;
+  }
+  .markdown-body a { display: inline-block; text-decoration: none; }
+  html[data-viewport="mobile"] .markdown-body p:last-child a {
+    max-width: calc(50% - 6px);
+  }
+  html[data-viewport="mobile"] .markdown-body p:last-child img {
+    width: 100% !important;
+  }
+
+  @media (max-width: 760px) {
+    .gh-body { grid-template-columns: 1fr; padding: 14px; gap: 14px; }
+    .gh-sidebar { display: flex; gap: 12px; align-items: center; }
+    .gh-avatar { width: 58px; height: 58px; margin-bottom: 0; flex-shrink: 0; }
+    .markdown-body { padding: 12px; }
+    .markdown-body p:last-child a { max-width: calc(50% - 6px); }
+    .markdown-body p:last-child img { width: 100% !important; }
+  }
+  .meta-cards {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px; margin-top: 28px;
+  }
+  .card {
+    background: var(--ui-surface); border: 1px solid var(--ui-border); padding: 16px;
+    font-size: 13px; color: var(--ui-muted);
+  }
+  .card h3 { margin: 0 0 8px; font-family: var(--mono); font-size: 13px; color: var(--ui-text); }
+  .card code { font-family: var(--mono); font-size: 12px; color: var(--ui-copper); }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div>
+    <span class="brand-title">MORN1NGST4R // FINAL PRODUCTION README PREVIEW</span>
+    <span class="brand-sub">Live ./assets/ · Candidate C Approved</span>
+  </div>
+  <div class="controls">
+    <div class="seg" role="group" aria-label="GitHub Theme">
+      <button id="btn-dark" class="active" onclick="setTheme('dark')">GitHub Dark ★</button>
+      <button id="btn-light" onclick="setTheme('light')">GitHub Light</button>
+    </div>
+    <div class="seg" role="group" aria-label="Viewport">
+      <button id="btn-desktop" class="active" onclick="setViewport('desktop')">Desktop 896px</button>
+      <button id="btn-mobile" onclick="setViewport('mobile')">Mobile 390px</button>
+    </div>
+    <button class="replay-btn" onclick="replaySVG()">Replay SVG</button>
+    <a class="replay-btn" href="./index.html">Comparison Gallery →</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="gh-frame" id="capture-target">
+    <div class="gh-header-bar"><span>github.com/Adibayuluthfiansyah</span><span>LOCAL PRODUCTION README.md PREVIEW</span></div>
+    <div class="gh-body">
+      <aside class="gh-sidebar">
+        <img class="gh-avatar" src="../../source-photo.png" alt="Adibayu avatar" />
+        <div>
+          <div class="gh-name">Adibayu Luthfiansyah</div>
+          <div class="gh-handle">Adibayuluthfiansyah</div>
+          <p class="gh-bio">morn1ngst4r</p>
+        </div>
+      </aside>
+      <div class="gh-readme-box">
+        <div class="gh-readme-head">Adibayuluthfiansyah / README.md</div>
+        <div class="markdown-body">
+          <!-- Exact production README.md markup -->
+          <p align="center">
+            <img id="hero-svg" src="../../assets/copperplate-signal.svg" width="444" alt="Adibayu Luthfiansyah Setyawan — Morn1ngst4r" />
+            <img src="../../assets/copperplate-portrait.gif" width="317" alt="Computational intaglio portrait of Adibayu Luthfiansyah Setyawan" />
+          </p>
+          <p align="center">
+            <a href="https://adibayuluthfiansyah.dev" target="_blank" rel="noopener"><img src="../../assets/banner-portfolio.svg" width="172" alt="Portfolio" /></a>
+            <a href="https://www.linkedin.com/in/adibayuluthfiansyah/" target="_blank" rel="noopener"><img src="../../assets/banner-linkedin.svg" width="172" alt="LinkedIn" /></a>
+            <a href="https://instagram.com/adibayuluthfiansyah" target="_blank" rel="noopener"><img src="../../assets/banner-instagram.svg" width="172" alt="Instagram" /></a>
+            <a href="mailto:adibayuluthfiansyah@gmail.com"><img src="../../assets/banner-email.svg" width="172" alt="Email" /></a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="meta-cards">
+    <div class="card">
+      <h3>Final C × B × A Production Payload</h3>
+      <div><code>assets/copperplate-signal.svg</code> — 24.6 KB (vector outlines)</div>
+      <div><code>assets/copperplate-portrait.gif</code> — 629.2 KB (16 fps, 68 frames, 5-stage)</div>
+      <div><code>assets/banner-*.svg</code> (×4) — 18.0 KB total (vector outlines)</div>
+      <div style="margin-top:6px; color:var(--ui-text);"><strong>Total: 671.8 KB</strong></div>
+    </div>
+    <div class="card">
+      <h3>C × B × A Hybrid Synthesis</h3>
+      <div>• <strong>C:</strong> Obsidian/copper diptych, 3-strata relief signal, engraved banners</div>
+      <div>• <strong>B:</strong> Monumental 54pt Roman + 33pt high-contrast Italic serif block</div>
+      <div>• <strong>A:</strong> 5-stage Resting → Fine ASCII → Crosshatch → Intaglio → Copper loop</div>
+    </div>
+    <div class="card">
+      <h3>Workflow &amp; Reduced-Motion Honesty</h3>
+      <div>• <code>snake.yml</code> only pushes to branch <code>output</code> (cannot touch <code>main</code>).</div>
+      <div>• SVG animations honor <code>prefers-reduced-motion</code>; GIFs on GitHub do not (calm resting hold mitigates motion).</div>
+    </div>
+  </div>
+
+  <!-- Focused 4-Way C x B x A Comparison -->
+  <div style="margin-top:36px; border-top:1px solid var(--ui-border); padding-top:24px;">
+    <h2 style="margin:0 0 16px; font-size:18px; font-family:var(--mono);">Focused Comparison — C · C+B · C+A · Final Integrated C × B × A</h2>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(380px, 1fr)); gap:18px;">
+      <div class="card">
+        <h3>1. Existing Candidate C (Baseline)</h3>
+        <div style="display:flex; gap:6px; align-items:center; margin-bottom:10px;">
+          <img src="../prev-prod/copperplate-signal.svg" style="width:58%; height:auto;" alt="Existing C plate" />
+          <img src="../prev-prod/copperplate-portrait.gif" style="width:41%; height:auto;" alt="Existing C portrait" />
+        </div>
+        <div>Original intaglio crosshatch + system serif text + single spiky signal.</div>
+      </div>
+      <div class="card">
+        <h3>2. C + Refined Candidate B Typography</h3>
+        <div style="display:flex; gap:6px; align-items:center; margin-bottom:10px;">
+          <img src="../hybrid-cba/hybrid-cba-signal.svg" style="width:58%; height:auto;" alt="C+B typography" />
+          <img src="../prev-prod/copperplate-portrait.gif" style="width:41%; height:auto;" alt="Existing C portrait" />
+        </div>
+        <div>Monumental 54pt vector serif + high-contrast italic surname + 3-strata topographic relief signal.</div>
+      </div>
+      <div class="card">
+        <h3>3. C + Hybrid Computational ASCII (A)</h3>
+        <div style="display:flex; gap:6px; align-items:center; margin-bottom:10px;">
+          <img src="../prev-prod/copperplate-signal.svg" style="width:58%; height:auto;" alt="Existing C plate" />
+          <img src="../hybrid-cba/hybrid-cba-portrait.gif" style="width:41%; height:auto;" alt="Hybrid ASCII portrait" />
+        </div>
+        <div>5-stage Resting → Fine ASCII Engraving → Crosshatch → Detailed Intaglio → Copper Illumination animation.</div>
+      </div>
+      <div class="card" style="border-color:rgba(224,122,71,0.6);">
+        <h3>4. ★ Final Integrated C × B × A (Promoted)</h3>
+        <div style="display:flex; gap:6px; align-items:center; margin-bottom:10px;">
+          <img src="../../assets/copperplate-signal.svg" style="width:58%; height:auto;" alt="Final C x B x A signal" />
+          <img src="../../assets/copperplate-portrait.gif" style="width:41%; height:auto;" alt="Final C x B x A portrait" />
+        </div>
+        <div>Full synthesis: monumental vector typography, 3-strata relief, unified diptych seam, 5-stage ASCII-intaglio animation, engraved banners.</div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+  function setTheme(t) {
+    document.documentElement.setAttribute('data-gh-theme', t);
+    document.getElementById('btn-dark').classList.toggle('active', t === 'dark');
+    document.getElementById('btn-light').classList.toggle('active', t === 'light');
+  }
+  function setViewport(v) {
+    document.documentElement.setAttribute('data-viewport', v);
+    document.getElementById('btn-desktop').classList.toggle('active', v === 'desktop');
+    document.getElementById('btn-mobile').classList.toggle('active', v === 'mobile');
+  }
+  function replaySVG() {
+    const el = document.getElementById('hero-svg');
+    el.src = '../../assets/copperplate-signal.svg?r=' + Date.now();
+  }
+</script>
+</body>
+</html>

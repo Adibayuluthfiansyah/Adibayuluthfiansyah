@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="50" viewBox="0 0 174 50" role="img" aria-label="LinkedIn">
+  <style>
+    .plate { fill: #10161F; }
+    .rule { stroke: #223040; stroke-width: 1; }
+    .ink { fill: #F2ECE1; }
+    .cop { fill: #E07A47; }
+    .icon { color: #E07A47; }
+    .label { font-family: Georgia, "Times New Roman", "C059", serif; font-size: 14.5px; letter-spacing: 0.015em; }
+  </style>
+  <rect class="plate" width="174" height="50"/>
+  <rect x="0.5" y="0.5" width="173" height="49" fill="none" class="rule"/>
+  <rect class="cop" x="0" y="0" width="22" height="2"/>
+  <g class="icon">
+    <rect x="17" y="18" width="14" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.35"/>
+    <circle cx="20.7" cy="21.5" r="0.95" fill="currentColor"/>
+    <line x1="20.7" y1="24" x2="20.7" y2="29" stroke="currentColor" stroke-width="1.35"/>
+    <path d="M23.8 29 V24 M23.8 25.7 C23.8 24.1 27.6 24.1 27.6 25.9 V29" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+  </g>
+  <text x="44" y="29.5" class="label ink">LinkedIn</text>
+  <path d="M153 22 L157.5 25 L153 28" fill="none" stroke="#4D6075" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

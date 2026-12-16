@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" role="img" aria-label="Adibayu Luthfiansyah Setyawan — Archival Technical Plate">
+  <style>
+    .bg { fill: #0C1219; }
+    .plate { fill: #131C26; }
+    .rule { stroke: #253445; stroke-width: 1; }
+    .ink { fill: #EDE8DC; }
+    .body { fill: #C8C4B9; }
+    .muted { fill: #8392A3; }
+    .copper { fill: #DF7A47; }
+    .copper-stroke { stroke: #DF7A47; fill: none; }
+    .ink-stroke { stroke: #EDE8DC; fill: none; }
+    .serif { font-family: Georgia, "Times New Roman", "C059", serif; }
+    .mono { font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .wave {
+      stroke-dasharray: 520;
+      stroke-dashoffset: 520;
+      animation: traceWave 2.4s cubic-bezier(0.23, 1, 0.32, 1) 0.2s forwards;
+    }
+    .scan-dot {
+      animation: dotSlide 4.2s cubic-bezier(0.77, 0, 0.175, 1) infinite;
+    }
+    @keyframes traceWave { to { stroke-dashoffset: 0; } }
+    @keyframes dotSlide {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(460px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .wave { stroke-dashoffset: 0; animation: none; }
+      .scan-dot { animation: none; }
+    }
+  </style>
+
+  <!-- Archival Paper & Double Hairline Frame -->
+  <rect class="bg" width="880" height="360"/>
+  <rect x="0.5" y="0.5" width="879" height="359" fill="none" class="rule"/>
+  <rect x="10.5" y="10.5" width="859" height="339" fill="none" class="rule"/>
+
+  <!-- Left Engraved Lithograph Portrait Plate -->
+  <rect class="plate" x="24" y="24" width="236" height="290"/>
+  <image href="data:image/png;base64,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" x="24" y="24" width="236" height="290" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="24.5" y="24.5" width="235" height="289" fill="none" class="rule"/>
+
+  <!-- Registration crosshairs -->
+  <line x1="18" y1="24" x2="30" y2="24" class="copper-stroke" stroke-width="1"/>
+  <line x1="24" y1="18" x2="24" y2="30" class="copper-stroke" stroke-width="1"/>
+  <line x1="254" y1="314" x2="266" y2="314" class="copper-stroke" stroke-width="1"/>
+  <line x1="260" y1="308" x2="260" y2="320" class="copper-stroke" stroke-width="1"/>
+  <text x="24" y="334" class="mono muted" font-size="9.5">PLATE I · COPPERPLATE STIPPLE · 1:1</text>
+
+  <!-- Right Technical Specification Sheet -->
+  <text x="292" y="44" class="mono copper" font-size="11">SPECIFICATION SHEET  //  MORN1NGST4R</text>
+  <text x="852" y="44" class="mono muted" font-size="10.5" text-anchor="end">REV. 2026</text>
+  <line x1="292" y1="56" x2="852" y2="56" class="rule"/>
+
+  <text x="292" y="104" class="serif ink" font-size="40">Adibayu Luthfiansyah</text>
+  <text x="292" y="136" class="serif muted" font-size="24" font-style="italic">Setyawan — Systems, Web &amp; Security</text>
+
+  <text x="292" y="174" class="mono body" font-size="12.5">I build web applications, Rust/Go command-line tools, and browser</text>
+  <text x="292" y="194" class="mono body" font-size="12.5">audio software from Pontianak. Web security research acknowledged</text>
+  <text x="292" y="214" class="mono body" font-size="12.5">by BMKG's incident response team (CSIRT).</text>
+
+  <!-- Animated Signal / DSP Waveform (RiffKernel + Security telemetry reference) -->
+  <line x1="292" y1="242" x2="852" y2="242" class="rule"/>
+  <path class="copper-stroke wave" stroke-width="1.6"
+        d="M292,268 L338,268 L352,268 L362,252 L372,284 L382,248 L392,288 L404,262 L416,274 L428,268 L510,268 L522,256 L534,280 L546,246 L558,290 L570,260 L582,272 L596,268 L712,268 L724,258 L736,278 L748,264 L760,268 L852,268"/>
+  <circle class="copper scan-dot" cx="340" cy="268" r="3"/>
+  <line x1="292" y1="296" x2="852" y2="296" class="rule"/>
+
+  <!-- Specification Metadata Grid -->
+  <text x="292" y="318" class="mono muted" font-size="10">LANGUAGES</text>
+  <text x="292" y="334" class="mono ink" font-size="11.5">Rust · Go · TypeScript · C</text>
+
+  <text x="530" y="318" class="mono muted" font-size="10">DISCIPLINES</text>
+  <text x="530" y="334" class="mono ink" font-size="11.5">Full-Stack · CLI · Web Security</text>
+
+  <text x="772" y="318" class="mono muted" font-size="10">ENVIRONMENT</text>
+  <text x="772" y="334" class="mono copper" font-size="11.5">Linux · Neovim</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="46" viewBox="0 0 206 46" role="img" aria-label="LinkedIn — /in/adibayuluthfiansyah">
+  <style>
+    .bg { fill: #F3EFE6; }
+    .ink { fill: #17212C; }
+    .muted { fill: #6E7884; }
+    .copper { fill: #B35428; }
+    .rule { stroke: #D7D0C2; stroke-width: 1; }
+    .serif { font-family: Georgia, "Times New Roman", "C059", serif; font-size: 13.5px; }
+    .mono { font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; }
+  </style>
+  <rect class="bg" width="206" height="46"/>
+  <line x1="0" y1="45.5" x2="206" y2="45.5" class="rule"/>
+  <rect class="copper" x="0" y="13" width="2" height="19"/>
+  <text x="12" y="21" class="serif ink">LinkedIn</text>
+  <text x="12" y="36" class="mono muted">/in/adibayuluthfiansyah</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="390" viewBox="0 0 504 390" role="img" aria-label="Adibayu Luthfiansyah Setyawan — Copperplate Signal">
+  <style>
+    .bg { fill: #F3EFE6; }
+    .rule { stroke: #D0C8B8; stroke-width: 1; }
+    .hi { fill: #151F2B; }
+    .muted { fill: #5E6B78; }
+    .cop { fill: #B85627; }
+    .serif { font-family: Georgia, "Times New Roman", "C059", serif; letter-spacing: -0.02em; }
+    .mono { font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.14em; }
+    .sig { stroke-dasharray: 760; animation: drawSig 1.6s cubic-bezier(0.23, 1, 0.32, 1) 0.35s both; }
+    @keyframes drawSig { from { stroke-dashoffset: 760; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .sig { animation: none; stroke-dashoffset: 0; } }
+  </style>
+  <rect class="bg" width="504" height="390"/>
+  <rect x="0.5" y="0.5" width="503" height="389" fill="none" class="rule"/>
+  <rect x="34" y="54" width="42" height="2" class="cop"/>
+  <text x="34" y="42" class="mono cop" font-size="11">MORN1NGST4R</text>
+  <text x="34" y="138" class="serif hi" font-size="44">Adibayu</text>
+  <text x="34" y="182" class="serif hi" font-size="34">Luthfiansyah</text>
+  <text x="34" y="218" class="serif muted" font-size="26" font-style="italic">Setyawan</text>
+  <line x1="34" y1="296" x2="468" y2="296" class="rule" stroke-dasharray="2 4"/>
+  <path class="sig" d="M34.0,296.0 L40.9,296.0 L47.8,296.0 L54.7,296.0 L61.6,296.0 L68.4,296.0 L75.3,296.0 L82.2,296.0 L89.1,296.0 L96.0,296.0 L102.9,296.0 L109.8,296.0 L116.7,296.0 L123.6,296.0 L130.4,296.0 L137.3,296.0 L144.2,296.0 L151.1,296.0 L158.0,296.0 L164.9,296.0 L171.8,294.7 L178.7,294.6 L185.6,290.7 L192.4,286.9 L199.3,290.0 L206.2,293.3 L213.1,280.5 L220.0,271.8 L226.9,279.7 L233.8,291.4 L240.7,286.3 L247.6,272.0 L254.4,273.4 L261.3,288.0 L268.2,290.0 L275.1,276.8 L282.0,274.2 L288.9,285.9 L295.8,293.3 L302.7,286.5 L309.6,277.7 L316.4,279.9 L323.3,292.0 L330.2,287.6 L337.1,280.5 L344.0,284.8 L350.9,292.3 L357.8,294.2 L364.7,292.8 L371.6,296.0 L378.4,296.0 L385.3,296.0 L392.2,296.0 L399.1,296.0 L406.0,296.0 L412.9,296.0 L419.8,296.0 L426.7,296.0 L433.6,296.0 L440.4,296.0 L447.3,296.0 L454.2,296.0 L461.1,296.0 L468.0,296.0" fill="none" stroke="#B85627" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="34" cy="296" r="2.2" class="cop"/>
+  <circle cx="468" cy="296" r="2.2" class="cop"/>
+</svg>

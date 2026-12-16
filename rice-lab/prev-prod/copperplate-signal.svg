@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="390" viewBox="0 0 504 390" role="img" aria-label="Adibayu Luthfiansyah Setyawan — Morn1ngst4r">
+  <style>
+    .bg { fill: #0A0E14; }
+    .rule { stroke: #1F2B3A; stroke-width: 1; }
+    .hi { fill: #F2ECE1; }
+    .muted { fill: #8A9BAE; }
+    .cop { fill: #E07A47; }
+    .serif { font-family: Georgia, "Times New Roman", "C059", serif; }
+    .mono { font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .t-in { animation: rise 0.55s cubic-bezier(0.23, 1, 0.32, 1) 0.05s both; }
+    .r-in { stroke-dasharray: 440; animation: draw 0.65s cubic-bezier(0.23, 1, 0.32, 1) 0.04s both; }
+    .sig { stroke-dasharray: 760; animation: draw 1.0s cubic-bezier(0.23, 1, 0.32, 1) 0.15s both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes draw { from { stroke-dashoffset: 760; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .t-in, .r-in, .sig { animation: none; opacity: 1; transform: none; stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <rect class="bg" width="504" height="390"/>
+  <rect x="0.5" y="0.5" width="503" height="389" fill="none" class="rule"/>
+
+  <!-- Subtle top-left copper index corner matching portrait diptych -->
+  <line x1="0" y1="0.75" x2="18" y2="0.75" stroke="#E07A47" stroke-width="1.5"/>
+  <line x1="0.75" y1="0" x2="0.75" y2="18" stroke="#E07A47" stroke-width="1.5"/>
+
+  <!-- Alias & architectural top rule -->
+  <text x="38" y="48" class="mono cop" font-size="11.5" letter-spacing="0.18em">MORN1NGST4R</text>
+  <line x1="38" y1="62" x2="466" y2="62" class="rule r-in"/>
+  <rect x="38" y="61" width="42" height="2" class="cop"/>
+
+  <!-- Monumental editorial serif hierarchy -->
+  <g class="t-in">
+    <text x="36" y="148" class="serif hi" font-size="50" letter-spacing="-0.025em">Adibayu</text>
+    <text x="38" y="192" class="serif hi" font-size="36" letter-spacing="-0.02em">Luthfiansyah</text>
+    <text x="38" y="228" class="serif muted" font-size="26" font-style="italic" letter-spacing="-0.01em">Setyawan</text>
+  </g>
+
+  <!-- Authentic portrait-derived topographic signal trace -->
+  <line x1="38" y1="318" x2="466" y2="318" class="rule" stroke-dasharray="2 4"/>
+  <path class="sig" d="M38.0,318.0 L44.4,318.0 L50.8,318.0 L57.2,318.0 L63.6,318.0 L69.9,318.0 L76.3,318.0 L82.7,318.0 L89.1,318.0 L95.5,318.0 L101.9,318.0 L108.3,318.0 L114.7,318.0 L121.0,318.0 L127.4,318.0 L133.8,318.0 L140.2,318.0 L146.6,318.0 L153.0,318.0 L159.4,318.0 L165.8,318.0 L172.1,317.0 L178.5,315.1 L184.9,310.7 L191.3,311.2 L197.7,314.8 L204.1,313.3 L210.5,300.9 L216.9,291.3 L223.3,306.7 L229.6,313.2 L236.0,303.2 L242.4,293.5 L248.8,300.3 L255.2,312.1 L261.6,308.1 L268.0,295.5 L274.4,296.5 L280.7,309.2 L287.1,313.0 L293.5,305.3 L299.9,301.5 L306.3,306.9 L312.7,313.8 L319.1,307.1 L325.5,298.1 L331.9,300.9 L338.2,312.8 L344.6,314.1 L351.0,308.5 L357.4,310.4 L363.8,315.6 L370.2,318.0 L376.6,318.0 L383.0,318.0 L389.3,318.0 L395.7,318.0 L402.1,318.0 L408.5,318.0 L414.9,318.0 L421.3,318.0 L427.7,318.0 L434.1,318.0 L440.4,318.0 L446.8,318.0 L453.2,318.0 L459.6,318.0 L466.0,318.0" fill="none" stroke="#E07A47" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="38" cy="318" r="2.2" class="cop"/>
+  <circle cx="466" cy="318" r="2.2" class="cop"/>
+</svg>

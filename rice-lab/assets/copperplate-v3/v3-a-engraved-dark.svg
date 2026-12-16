@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="410" viewBox="0 0 880 410" role="img" aria-label="Adibayu Luthfiansyah Setyawan — Morn1ngst4r">
+  <style>
+    .bg { fill: #0A0E14; }
+    .plate { fill: #10161F; }
+    .rule { stroke: #202C3B; stroke-width: 1; }
+    .under { fill: #283647; }
+    .mid { fill: #6B8094; }
+    .hi { fill: #F2ECE1; }
+    .cop { fill: #E07A47; }
+    .muted { fill: #8596A8; }
+    .ascii { font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 5.7px; letter-spacing: 0.12px; }
+    .serif { font-family: Georgia, "Times New Roman", "C059", serif; letter-spacing: -0.015em; }
+    .mono { font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.14em; }
+    .p1 { animation: press 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.05s both; }
+    .p2 { animation: press 0.75s cubic-bezier(0.23, 1, 0.32, 1) 0.28s both; }
+    .p3 { animation: press 0.8s cubic-bezier(0.23, 1, 0.32, 1) 0.52s both; }
+    .p4 { animation: press 0.85s cubic-bezier(0.23, 1, 0.32, 1) 0.78s both; }
+    .sig { stroke-dasharray: 700; stroke-dashoffset: 0; animation: drawSig 1.5s cubic-bezier(0.23, 1, 0.32, 1) 0.65s both; }
+    .type-in { animation: rise 0.75s cubic-bezier(0.23, 1, 0.32, 1) 0.42s both; }
+    @keyframes press { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes drawSig { from { stroke-dashoffset: 700; opacity: 0.3; } to { stroke-dashoffset: 0; opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .p1, .p2, .p3, .p4, .sig, .type-in { animation: none; opacity: 1; transform: none; stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <!-- Deep Obsidian Ground & Architectural Frame -->
+  <rect class="bg" width="880" height="410"/>
+  <rect x="0.5" y="0.5" width="879" height="409" fill="none" class="rule"/>
+
+  <!-- Left Engraved Slate Portrait Plate -->
+  <rect class="plate" x="18" y="18" width="414" height="374"/>
+  <rect x="18.5" y="18.5" width="413" height="373" fill="none" class="rule"/>
+  <!-- Restrained copper corner index marks -->
+  <line x1="18" y1="18" x2="34" y2="18" stroke="#E07A47" stroke-width="1.5"/>
+  <line x1="18" y1="18" x2="18" y2="34" stroke="#E07A47" stroke-width="1.5"/>
+  <line x1="416" y1="392" x2="432" y2="392" stroke="#E07A47" stroke-width="1.5"/>
+  <line x1="432" y1="376" x2="432" y2="392" stroke="#E07A47" stroke-width="1.5"/>
+
+  <g class="p1">
+    <text x="34" y="73.6" class="ascii under" xml:space="preserve">                                                 /:/:/:                                                 </text>
+    <text x="34" y="79.2" class="ascii under" xml:space="preserve">                                            /:/:/:/:/:/:/:/:                                            </text>
+    <text x="34" y="84.8" class="ascii under" xml:space="preserve">                                        :/:/:/:/:/:/:/:/:/:/:/:                                         </text>
+    <text x="34" y="90.5" class="ascii under" xml:space="preserve">                                      /:/:/:/:/:/:/:/:/:/:/:/:/:/:/:                                    </text>
+    <text x="34" y="96.2" class="ascii under" xml:space="preserve">                                   /:/:/:/:/:/:/:/:/:/:/:/:/:/:/:/:/:/:                                 </text>
+    <text x="34" y="101.8" class="ascii under" xml:space="preserve">                                -:/:/:/:/:/:/:/:/:/:/:/:/:/-----/:/:/:/:                                </text>
+    <text x="34" y="107.5" class="ascii under" xml:space="preserve">                              -  /:/:/:/:/:/:/:/:/:/:/:/--      --:/:/:/:                               </text>
+    <text x="34" y="113.1" class="ascii under" xml:space="preserve">                            /   /:/:/:/:/:/:/:/:/:/:/://          \\/:/:/                               </text>
+    <text x="34" y="118.8" class="ascii under" xml:space="preserve">                           /   |:/:/:/:/:/:/:/:/:/ /:/             \ /:/:/                              </text>
+    <text x="34" y="124.4" class="ascii under" xml:space="preserve">                          / -\  ||/ /:/:/:/:/:/:/:///               \\\:/:                              </text>
+    <text x="34" y="130.1" class="ascii under" xml:space="preserve">                        :/:-//  |-  :/:/:/:/:/:/://                    --\                              </text>
+    <text x="34" y="135.7" class="ascii under" xml:space="preserve">                       :/:/    //  ||-/:/:/:/:/-//                        \                             </text>
+    <text x="34" y="141.4" class="ascii under" xml:space="preserve">                       / \|   \/   |-- /:/:/:///                           /                            </text>
+    <text x="34" y="147.0" class="ascii under" xml:space="preserve">                      /:/:| -    /-   \\/:/:///          ///------/\\ \ /:/--                           </text>
+    <text x="34" y="152.7" class="ascii under" xml:space="preserve">                      :/:/ -:\  //     |:/://                \:/:/:/:/   /                              </text>
+    <text x="34" y="158.3" class="ascii under" xml:space="preserve">                     :/:/:/:/:--/     -:/:///                 /:/:/ -- /-:\                             </text>
+    <text x="34" y="164.0" class="ascii under" xml:space="preserve">                     /:/:/:/:/:/:----/:/://             -\| //:/:|     \\/:/:                           </text>
+    <text x="34" y="169.6" class="ascii under" xml:space="preserve">                     :/:/:/:/:/:/:/:/:/://                  \\/://      \\-                             </text>
+    <text x="34" y="175.2" class="ascii under" xml:space="preserve">                     /:/:/:/:/:/:/:/:/://                    --/          -\                            </text>
+    <text x="34" y="180.9" class="ascii under" xml:space="preserve">                      /:/:/:/:/:/:/-----                                    \                           </text>
+    <text x="34" y="186.6" class="ascii under" xml:space="preserve">                      :/:/:/:/:/--                                                                      </text>
+    <text x="34" y="192.2" class="ascii under" xml:space="preserve">                      /:/:/:/-/          \                        |     -----\                          </text>
+    <text x="34" y="197.9" class="ascii under" xml:space="preserve">                       /:/:/|    ||                                   |\--:-/| |                        </text>
+    <text x="34" y="203.5" class="ascii under" xml:space="preserve">                        /:/:\\                                            \--| /                        </text>
+    <text x="34" y="209.2" class="ascii under" xml:space="preserve">                         /:/:\\                                               /                         </text>
+    <text x="34" y="214.8" class="ascii under" xml:space="preserve">                          /:/:\\\                                 /----\-\/://\                         </text>
+    <text x="34" y="220.5" class="ascii under" xml:space="preserve">                          :/:/:/\---   |\                        |--       |                            </text>
+    <text x="34" y="226.1" class="ascii under" xml:space="preserve">                           :/:/:/:/\\                                   ///:|                           </text>
+    <text x="34" y="231.8" class="ascii under" xml:space="preserve">                            :/:/:/:/\\                                     -                            </text>
+    <text x="34" y="237.4" class="ascii under" xml:space="preserve">                             :/:/:/:/\                                                                  </text>
+    <text x="34" y="243.1" class="ascii under" xml:space="preserve">                           /:/:/:/:/:/|                                   /---                          </text>
+    <text x="34" y="248.7" class="ascii under" xml:space="preserve">                    /:/:/:/:/:/:/:/:/:|            -\\/------------------//:/:                          </text>
+    <text x="34" y="254.4" class="ascii under" xml:space="preserve">                   / /:/:/:/:/:/:/:/:/|                -----:/:/:/:/:/:/:                               </text>
+    <text x="34" y="260.0" class="ascii under" xml:space="preserve">                   -/x/-/x/-/x/-/x/-/x/                     /x/-/x/-                                    </text>
+    <text x="34" y="265.6" class="ascii under" xml:space="preserve">                 /-/x/ / /-/x/-/x/-/                         /-/x/-/x                                   </text>
+    <text x="34" y="271.3" class="ascii under" xml:space="preserve">                /-/x/-/x/-/x/-/x/-/                          -/x/ /x/-/                                 </text>
+    <text x="34" y="277.0" class="ascii under" xml:space="preserve">               /-/x/-/x/-/x/-/x/-/x/                          x/ /x/-/x/                                </text>
+    <text x="34" y="282.6" class="ascii under" xml:space="preserve">              /-/x/-/x/-/x/-/x/-/x/-/                         /-/x/-/x/-                                </text>
+    <text x="34" y="288.2" class="ascii under" xml:space="preserve">             /-/x/-/x/-/x/-/x/-/x/-/x/                     /  - x/-/x/-/x                               </text>
+    <text x="34" y="293.9" class="ascii under" xml:space="preserve">             -/x/-/x/-/x/-/x/-/x/-/x/-/                   /x/-/ /-/x/-/x/-                              </text>
+    <text x="34" y="299.6" class="ascii under" xml:space="preserve">           /-/x/-/x/-/x/-/x/-/x/-/x/-/x/-                  /-/ /-/x/-/x/-/x/-/                          </text>
+    <text x="34" y="305.2" class="ascii under" xml:space="preserve">          /-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/              x/-/x/-/x/-/x/-/x/-/x/-/                       </text>
+    <text x="34" y="310.9" class="ascii under" xml:space="preserve">         /-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/         /x/-/x/-/x/-/x/-/x/-/x/-/x/-/                    </text>
+    <text x="34" y="316.5" class="ascii under" xml:space="preserve">       x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/                   </text>
+    <text x="34" y="322.2" class="ascii under" xml:space="preserve">    ·/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x                 </text>
+    <text x="34" y="327.8" class="ascii under" xml:space="preserve">  :·:·/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-                </text>
+    <text x="34" y="333.5" class="ascii under" xml:space="preserve">·:·:·:·:x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/ /x/-/x/-/x/-/x/-/x/-/x/-/x/-/x               </text>
+    <text x="34" y="339.1" class="ascii under" xml:space="preserve">:·:·:·:·:·/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x/-/x:·              </text>
+    <text x="34" y="344.8" class="ascii under" xml:space="preserve"> :·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·             </text>
+    <text x="34" y="350.4" class="ascii under" xml:space="preserve"> · ·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:             </text>
+    <text x="34" y="356.1" class="ascii under" xml:space="preserve">·  · :·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·             </text>
+    <text x="34" y="361.7" class="ascii under" xml:space="preserve">  ·  ·  · :·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:·:· ·              </text>
+    <text x="34" y="367.4" class="ascii under" xml:space="preserve"> ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·            </text>
+    <text x="34" y="373.0" class="ascii under" xml:space="preserve">·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·             </text>
+  </g>
+  <g class="p2">
+    <text x="34" y="107.5" class="ascii mid" xml:space="preserve">                               ;;                         :;----                                        </text>
+    <text x="34" y="113.1" class="ascii mid" xml:space="preserve">                             --:                        ---+=+=+=-                                      </text>
+    <text x="34" y="118.8" class="ascii mid" xml:space="preserve">                            =;·                   :   //     x+=+=- :                                   </text>
+    <text x="34" y="124.4" class="ascii mid" xml:space="preserve">                           ·  ·:   :                          ==;-;;                                    </text>
+    <text x="34" y="130.1" class="ascii mid" xml:space="preserve">                              ;;  ;·                             ++--:;                                 </text>
+    <text x="34" y="135.7" class="ascii mid" xml:space="preserve">                           :·-·  ;:                               +=-++ +;                              </text>
+    <text x="34" y="141.4" class="ascii mid" xml:space="preserve">                        :  :\;  -;;   :         /                --:-;===:·                             </text>
+    <text x="34" y="147.0" class="ascii mid" xml:space="preserve">                           ; ::=:  ·::                               : :                                </text>
+    <text x="34" y="152.7" class="ascii mid" xml:space="preserve">                          :   -:  ::;:;                     ;         :;; ·-                            </text>
+    <text x="34" y="158.3" class="ascii mid" xml:space="preserve">                                 ;::·:                       :        \    :;                           </text>
+    <text x="34" y="164.0" class="ascii mid" xml:space="preserve">                                                                      \                                 </text>
+    <text x="34" y="169.6" class="ascii mid" xml:space="preserve">                                                                           ;                            </text>
+    <text x="34" y="175.2" class="ascii mid" xml:space="preserve">                                                                         \  ·                           </text>
+    <text x="34" y="180.9" class="ascii mid" xml:space="preserve">                                                                             :                          </text>
+    <text x="34" y="186.6" class="ascii mid" xml:space="preserve">                                  //     \                                  /-;                         </text>
+    <text x="34" y="192.2" class="ascii mid" xml:space="preserve">                               / \                                            =                         </text>
+    <text x="34" y="197.9" class="ascii mid" xml:space="preserve">                              /                                                                         </text>
+    <text x="34" y="203.5" class="ascii mid" xml:space="preserve">                                                                         -    ;                         </text>
+    <text x="34" y="209.2" class="ascii mid" xml:space="preserve">                                                                         -/:-:                          </text>
+    <text x="34" y="220.5" class="ascii mid" xml:space="preserve">                                                                       x +; :;=                         </text>
+    <text x="34" y="226.1" class="ascii mid" xml:space="preserve">                                                                             ;=                         </text>
+    <text x="34" y="231.8" class="ascii mid" xml:space="preserve">                                                                     x  --- ·-+                         </text>
+    <text x="34" y="237.4" class="ascii mid" xml:space="preserve">                                      \      x+                           -;:=+                         </text>
+    <text x="34" y="243.1" class="ascii mid" xml:space="preserve">                                                ;:                      -/    ;                         </text>
+    <text x="34" y="254.4" class="ascii mid" xml:space="preserve">                    :                                 ;                                                 </text>
+    <text x="34" y="260.0" class="ascii mid" xml:space="preserve">                                                    ==     ;                                            </text>
+    <text x="34" y="265.6" class="ascii mid" xml:space="preserve">                      · :                                   :                                           </text>
+    <text x="34" y="271.3" class="ascii mid" xml:space="preserve">                                   |                             ;                                      </text>
+    <text x="34" y="277.0" class="ascii mid" xml:space="preserve">                                                            |:  -                                       </text>
+    <text x="34" y="282.6" class="ascii mid" xml:space="preserve">                                                          --·;                                          </text>
+    <text x="34" y="288.2" class="ascii mid" xml:space="preserve">                                                     +++ |: ;; :                                        </text>
+    <text x="34" y="293.9" class="ascii mid" xml:space="preserve">                                       \        x +==   |;     ;                                        </text>
+    <text x="34" y="299.6" class="ascii mid" xml:space="preserve">                                         -       ==-+    -·   :                                         </text>
+    <text x="34" y="305.2" class="ascii mid" xml:space="preserve">                                           ----+--:;-x--/                                               </text>
+    <text x="34" y="310.9" class="ascii mid" xml:space="preserve">                                              --;·;:;:;                                                 </text>
+    <text x="34" y="333.5" class="ascii mid" xml:space="preserve">                                                          :                                             </text>
+  </g>
+  <g class="p3">
+    <text x="34" y="118.8" class="ascii hi" xml:space="preserve">                                                          Xxx                                           </text>
+    <text x="34" y="124.4" class="ascii hi" xml:space="preserve">                                                        XXXX++                                          </text>
+    <text x="34" y="130.1" class="ascii hi" xml:space="preserve">                                                       #XxX                                             </text>
+    <text x="34" y="135.7" class="ascii hi" xml:space="preserve">                                                    ###%%#%###%%#      +                                </text>
+    <text x="34" y="141.4" class="ascii hi" xml:space="preserve">                                                   ####                                                 </text>
+    <text x="34" y="147.0" class="ascii hi" xml:space="preserve">                                                  ###                                                   </text>
+    <text x="34" y="152.7" class="ascii hi" xml:space="preserve">                                                #####                       +                           </text>
+    <text x="34" y="158.3" class="ascii hi" xml:space="preserve">                                               ######                                                   </text>
+    <text x="34" y="164.0" class="ascii hi" xml:space="preserve">                                              ######                                                    </text>
+    <text x="34" y="169.6" class="ascii hi" xml:space="preserve">                                             ######                 #  \                                </text>
+    <text x="34" y="175.2" class="ascii hi" xml:space="preserve">                                            ########     X          ###                                 </text>
+    <text x="34" y="180.9" class="ascii hi" xml:space="preserve">                                            ############%       ######%## \\                            </text>
+    <text x="34" y="186.6" class="ascii hi" xml:space="preserve">                                            #############%     X     #    -/                            </text>
+    <text x="34" y="192.2" class="ascii hi" xml:space="preserve">                                \           ##%%%#########%#%#XX                                        </text>
+    <text x="34" y="197.9" class="ascii hi" xml:space="preserve">                             + /|            ##%###########% X#               x                         </text>
+    <text x="34" y="203.5" class="ascii hi" xml:space="preserve">                              \|\      ##   %#%%#%%#%#% %#         #%                                   </text>
+    <text x="34" y="209.2" class="ascii hi" xml:space="preserve">                               \-        #  #%#%#%#%#%#  ##%                                            </text>
+    <text x="34" y="214.8" class="ascii hi" xml:space="preserve">                                 \-       #%%%%#%###%%%%%#%%###%                                        </text>
+    <text x="34" y="220.5" class="ascii hi" xml:space="preserve">                                           %%%%%#########%#%#%%         x                               </text>
+    <text x="34" y="226.1" class="ascii hi" xml:space="preserve">                                           XX%#%%#%%%#%%%%#%%%       #                                  </text>
+    <text x="34" y="231.8" class="ascii hi" xml:space="preserve">                                          XXX        %%#%% #%XXx  #Xx                                   </text>
+    <text x="34" y="237.4" class="ascii hi" xml:space="preserve">                                         ## +                ##%####X# ##X                              </text>
+    <text x="34" y="243.1" class="ascii hi" xml:space="preserve">                                          #                            -                                </text>
+    <text x="34" y="248.7" class="ascii hi" xml:space="preserve">                                         ###%%                                                          </text>
+    <text x="34" y="254.4" class="ascii hi" xml:space="preserve">                                        ###%#%%##                                                       </text>
+    <text x="34" y="260.0" class="ascii hi" xml:space="preserve">                                        ####%%XXxx++                                                    </text>
+    <text x="34" y="265.6" class="ascii hi" xml:space="preserve">                                    /-- ###%%##XXxXx                                                    </text>
+    <text x="34" y="271.3" class="ascii hi" xml:space="preserve">                                    |##%###%####XXxX#  #%                                               </text>
+    <text x="34" y="277.0" class="ascii hi" xml:space="preserve">                                    \\#####%%##XXxxX%%#                                                 </text>
+    <text x="34" y="282.6" class="ascii hi" xml:space="preserve">                                     \\#%#%%##XX+xxXX                                                   </text>
+    <text x="34" y="288.2" class="ascii hi" xml:space="preserve">                                      \\###%###xx+xxx   +                                               </text>
+    <text x="34" y="293.9" class="ascii hi" xml:space="preserve">                                        \-%%#Xxx x   xxX                                                </text>
+    <text x="34" y="299.6" class="ascii hi" xml:space="preserve">                                          --#XXx+    x#X/                                               </text>
+  </g>
+  <g class="p4">
+    <text x="34" y="118.8" class="ascii cop" xml:space="preserve">                                                        --                                              </text>
+    <text x="34" y="124.4" class="ascii cop" xml:space="preserve">                                                     ---                                                </text>
+    <text x="34" y="130.1" class="ascii cop" xml:space="preserve">                                                   //--    +-----                                       </text>
+    <text x="34" y="135.7" class="ascii cop" xml:space="preserve">                                                  //             +                                      </text>
+    <text x="34" y="141.4" class="ascii cop" xml:space="preserve">                                                 //    ----------                                       </text>
+    <text x="34" y="147.0" class="ascii cop" xml:space="preserve">                                               ///   +///                                               </text>
+    <text x="34" y="152.7" class="ascii cop" xml:space="preserve">                                             ///     |\-\\\\                                            </text>
+    <text x="34" y="158.3" class="ascii cop" xml:space="preserve">                                             //      +/----//      -                                    </text>
+    <text x="34" y="164.0" class="ascii cop" xml:space="preserve">                                           ///      //--   /      //--                                  </text>
+    <text x="34" y="169.6" class="ascii cop" xml:space="preserve">                                          ///      +|\-----\      // \\                                 </text>
+    <text x="34" y="175.2" class="ascii cop" xml:space="preserve">                                         //|        +---+ ++\   ///+   \\                               </text>
+    <text x="34" y="180.9" class="ascii cop" xml:space="preserve">                                        :|||             +++----         \                              </text>
+    <text x="34" y="186.6" class="ascii cop" xml:space="preserve">                                    ----\ \|              +---+ +-\\+ /---                              </text>
+    <text x="34" y="192.2" class="ascii cop" xml:space="preserve">                                  \\|/-\\ ||                    /: |+-//                                </text>
+    <text x="34" y="197.9" class="ascii cop" xml:space="preserve">                                   //|+\\\-|+               +  +:://||                                  </text>
+    <text x="34" y="203.5" class="ascii cop" xml:space="preserve">                                 \/--//  \\/           +  ++|/|\:-+  +\\\                               </text>
+    <text x="34" y="209.2" class="ascii cop" xml:space="preserve">                                 -/--/+/- ++           ++   ++++++-----/-                               </text>
+    <text x="34" y="214.8" class="ascii cop" xml:space="preserve">                                   ---//-\                      //                                      </text>
+    <text x="34" y="220.5" class="ascii cop" xml:space="preserve">                                    --/  \\                    +/   ---                                 </text>
+    <text x="34" y="226.1" class="ascii cop" xml:space="preserve">                                     \---/+                   ++\---+ |/                                </text>
+    <text x="34" y="231.8" class="ascii cop" xml:space="preserve">                                      \+--   ++++++++     +     ++    :-                                </text>
+    <text x="34" y="237.4" class="ascii cop" xml:space="preserve">                                       \\  +   ------------++         +                                 </text>
+    <text x="34" y="243.1" class="ascii cop" xml:space="preserve">                                       ||+ +\\+:  :--------------------                                 </text>
+    <text x="34" y="248.7" class="ascii cop" xml:space="preserve">                                       //     \\\\-                                                     </text>
+    <text x="34" y="254.4" class="ascii cop" xml:space="preserve">                                       |         ++\::                                                  </text>
+    <text x="34" y="260.0" class="ascii cop" xml:space="preserve">                                       |              :---:                                             </text>
+    <text x="34" y="265.6" class="ascii cop" xml:space="preserve">                                       /            +-----\\                                            </text>
+    <text x="34" y="271.3" class="ascii cop" xml:space="preserve">                                                     +-  ++\\                                           </text>
+    <text x="34" y="277.0" class="ascii cop" xml:space="preserve">                                                       +--//                                            </text>
+    <text x="34" y="282.6" class="ascii cop" xml:space="preserve">                                                     ---//                                              </text>
+  </g>
+
+  <!-- Right Editorial Identity & Portrait-Derived Copper Signal -->
+  <g class="type-in">
+    <text x="472" y="128" class="mono cop" font-size="11">MORN1NGST4R</text>
+    <line x1="472" y1="142" x2="832" y2="142" class="rule"/>
+
+    <text x="472" y="196" class="serif hi" font-size="38">Adibayu Luthfiansyah</text>
+    <text x="472" y="232" class="serif muted" font-size="27" font-style="italic">Setyawan</text>
+  </g>
+
+  <!-- Authentic Portrait-Derived Relief Signal Trace -->
+  <line x1="472" y1="304" x2="832" y2="304" class="rule" stroke-dasharray="2 4"/>
+  <path class="sig" d="M472.0,304.0 L477.7,304.0 L483.4,304.0 L489.1,304.0 L494.9,304.0 L500.6,304.0 L506.3,304.0 L512.0,304.0 L517.7,304.0 L523.4,304.0 L529.1,304.0 L534.9,304.0 L540.6,304.0 L546.3,304.0 L552.0,304.0 L557.7,304.0 L563.4,304.0 L569.1,304.0 L574.9,304.0 L580.6,304.0 L586.3,302.8 L592.0,302.7 L597.7,299.0 L603.4,295.6 L609.1,298.4 L614.9,301.4 L620.6,289.6 L626.3,281.5 L632.0,288.8 L637.7,299.7 L643.4,295.0 L649.1,281.8 L654.9,283.1 L660.6,296.6 L666.3,298.4 L672.0,286.2 L677.7,283.7 L683.4,294.6 L689.1,301.5 L694.9,295.2 L700.6,287.0 L706.3,289.0 L712.0,300.3 L717.7,296.2 L723.4,289.6 L729.1,293.6 L734.9,300.5 L740.6,302.3 L746.3,301.0 L752.0,304.0 L757.7,304.0 L763.4,304.0 L769.1,304.0 L774.9,304.0 L780.6,304.0 L786.3,304.0 L792.0,304.0 L797.7,304.0 L803.4,304.0 L809.1,304.0 L814.9,304.0 L820.6,304.0 L826.3,304.0 L832.0,304.0" fill="none" stroke="#E07A47" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="472" cy="304" r="2.2" class="cop"/>
+  <circle cx="832" cy="304" r="2.2" class="cop"/>
+</svg>

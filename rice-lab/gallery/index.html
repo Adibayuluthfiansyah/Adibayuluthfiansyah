@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en" data-gh-theme="dark" data-viewport="desktop" data-motion="animated">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MORN1NGST4R — Copperplate Circuit (Restored Dark Flagship Review)</title>
+<style>
+  :root {
+    --ui-bg: #070a0f;
+    --ui-surface: #0f151e;
+    --ui-border: #1e2a38;
+    --ui-text: #f2ece1;
+    --ui-muted: #8596a8;
+    --ui-copper: #e07a47;
+    --mono: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    --serif: Georgia, "Times New Roman", serif;
+  }
+
+  /* Authentic GitHub Theme Tokens */
+  html[data-gh-theme="dark"] {
+    --gh-canvas: #0d1117;
+    --gh-subtle: #161b22;
+    --gh-border: #30363d;
+    --gh-fg: #e6edf3;
+    --gh-muted: #8d96a0;
+  }
+  html[data-gh-theme="light"] {
+    --gh-canvas: #ffffff;
+    --gh-subtle: #f6f8fa;
+    --gh-border: #d0d7de;
+    --gh-fg: #1f2328;
+    --gh-muted: #656d76;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ui-bg);
+    color: var(--ui-text);
+    font-family: var(--sans);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(7, 10, 15, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--ui-border);
+    padding: 12px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .brand-title { font-family: var(--mono); font-size: 13px; font-weight: 700; letter-spacing: 0.04em; color: var(--ui-text); }
+  .brand-sub { font-family: var(--mono); font-size: 11px; color: var(--ui-muted); margin-left: 10px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+
+  .seg {
+    display: inline-flex;
+    border: 1px solid var(--ui-border);
+    background: var(--ui-surface);
+    padding: 2px;
+  }
+  .seg button {
+    border: 0;
+    background: transparent;
+    color: var(--ui-muted);
+    font-family: var(--mono);
+    font-size: 11px;
+    padding: 6px 11px;
+    cursor: pointer;
+  }
+  .seg button.active {
+    background: var(--ui-text);
+    color: #070a0f;
+    font-weight: 600;
+  }
+  .replay-btn {
+    font-family: var(--mono);
+    font-size: 11px;
+    background: transparent;
+    color: var(--ui-copper);
+    border: 1px solid rgba(224, 122, 71, 0.5);
+    padding: 6px 11px;
+    cursor: pointer;
+  }
+  .replay-btn:hover { background: rgba(224, 122, 71, 0.14); }
+
+  .nav-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 10px 24px;
+    border-bottom: 1px solid var(--ui-border);
+    background: #0b1017;
+  }
+  .nav-pills a {
+    color: var(--ui-muted);
+    text-decoration: none;
+    font-family: var(--mono);
+    font-size: 11px;
+    padding: 4px 10px;
+    border: 1px solid transparent;
+  }
+  .nav-pills a:hover { color: var(--ui-text); border-color: var(--ui-border); }
+  .nav-pills a.hi { color: var(--ui-copper); border-color: rgba(224, 122, 71, 0.45); }
+
+  .wrap { max-width: 1260px; margin: 0 auto; padding: 32px 24px 88px; }
+  section.block { margin-bottom: 68px; scroll-margin-top: 84px; }
+
+  .section-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px solid var(--ui-border);
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+  }
+  .section-head h2 { margin: 0; font-size: 21px; letter-spacing: -0.02em; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 8px; font-family: var(--mono); font-size: 11px; }
+  .tag { padding: 3px 8px; border: 1px solid var(--ui-border); color: var(--ui-muted); background: var(--ui-surface); }
+  .tag.ok { border-color: rgba(86, 211, 100, 0.45); color: #56d364; }
+  .tag.copper { border-color: rgba(224, 122, 71, 0.55); color: var(--ui-copper); }
+  .tag.warn { border-color: rgba(255, 123, 114, 0.45); color: #ff7b72; }
+
+  .lead { color: var(--ui-muted); max-width: 78ch; margin: 0 0 20px; font-size: 14px; }
+
+  /* Realistic GitHub Profile Shell */
+  .gh-frame {
+    background: var(--gh-canvas);
+    color: var(--gh-fg);
+    border: 1px solid var(--gh-border);
+    border-radius: 6px;
+    overflow: hidden;
+    margin: 0 auto;
+    transition: max-width 0.22s ease;
+  }
+  html[data-viewport="mobile"] .gh-frame { max-width: 390px; }
+  .gh-header-bar {
+    background: var(--gh-subtle);
+    border-bottom: 1px solid var(--gh-border);
+    padding: 9px 16px;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--gh-muted);
+    display: flex;
+    justify-content: space-between;
+  }
+  .gh-body {
+    display: grid;
+    grid-template-columns: 256px minmax(0, 1fr);
+    gap: 24px;
+    padding: 24px;
+  }
+  html[data-viewport="mobile"] .gh-body { grid-template-columns: 1fr; padding: 14px; gap: 14px; }
+  .gh-avatar {
+    width: 100%;
+    max-width: 236px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px solid var(--gh-border);
+    object-fit: cover;
+    object-position: top;
+    background: #0d1117;
+    display: block;
+    margin-bottom: 12px;
+  }
+  html[data-viewport="mobile"] .gh-sidebar { display: flex; gap: 12px; align-items: center; }
+  html[data-viewport="mobile"] .gh-avatar { width: 58px; height: 58px; margin-bottom: 0; flex-shrink: 0; }
+  .gh-name { font-size: 19px; font-weight: 600; line-height: 1.25; }
+  .gh-handle { font-size: 15px; color: var(--gh-muted); margin-bottom: 6px; }
+  .gh-bio { font-size: 13px; margin: 0; color: var(--gh-muted); }
+
+  .gh-readme-box {
+    border: 1px solid var(--gh-border);
+    border-radius: 6px;
+    overflow: hidden;
+    background: var(--gh-canvas);
+    max-width: 896px;
+  }
+  .gh-readme-head {
+    padding: 9px 16px;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--gh-muted);
+    border-bottom: 1px solid var(--gh-border);
+  }
+  .gh-readme-content { padding: 20px; }
+  html[data-viewport="mobile"] .gh-readme-content { padding: 12px; }
+  .gh-readme-content img { max-width: 100%; height: auto; display: block; }
+
+  /* Candidate C Split inside GitHub README (504px plate + 360px animated intaglio GIF) */
+  .c-split {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 10px;
+    align-items: stretch;
+  }
+  html[data-viewport="mobile"] .c-split { grid-template-columns: 1fr; }
+
+  /* Authentic GitHub-Native Inline 4x1 Desktop / 2x2 Mobile Banner Strip (174x50 each) */
+  .gh-banner-strip {
+    text-align: center;
+    margin-top: 14px;
+    line-height: 0;
+  }
+  .gh-banner-strip a {
+    display: inline-block;
+    margin: 4px 3px;
+    width: 174px;
+    max-width: calc(50% - 8px);
+    transition: opacity 0.15s ease;
+  }
+  .gh-banner-strip a:hover { opacity: 0.85; }
+  html[data-viewport="mobile"] .gh-banner-strip a {
+    width: calc(50% - 8px);
+  }
+
+  /* Theme & Motion Switches */
+  .only-dark, .only-light, .only-anim, .only-static { display: none !important; }
+  html[data-gh-theme="dark"] .only-dark { display: block !important; }
+  html[data-gh-theme="light"] .only-light { display: block !important; }
+  html[data-motion="animated"] .only-anim { display: block !important; }
+  html[data-motion="static"] .only-static { display: block !important; }
+
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 18px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+  .card {
+    background: var(--ui-surface);
+    border: 1px solid var(--ui-border);
+    padding: 18px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 14px; font-family: var(--mono); }
+  .card p, .card li { font-size: 13px; color: var(--ui-muted); margin: 5px 0; }
+  .card ul { padding-left: 18px; margin: 8px 0 0; }
+  .card img { width: 100%; height: auto; display: block; border: 1px solid var(--ui-border); }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div>
+    <span class="brand-title">MORN1NGST4R // COPPERPLATE CIRCUIT — DARK FLAGSHIP</span>
+    <span class="brand-sub">Production README Untouched · Founder Approval Pending</span>
+  </div>
+  <div class="controls">
+    <div class="seg" role="group" aria-label="GitHub Theme">
+      <button id="btn-dark" class="active" onclick="setTheme('dark')">GitHub Dark ★</button>
+      <button id="btn-light" onclick="setTheme('light')">GitHub Light</button>
+    </div>
+    <div class="seg" role="group" aria-label="Viewport">
+      <button id="btn-desktop" class="active" onclick="setViewport('desktop')">Desktop 896px</button>
+      <button id="btn-mobile" onclick="setViewport('mobile')">Mobile 390px</button>
+    </div>
+    <div class="seg" role="group" aria-label="Motion">
+      <button id="btn-anim" class="active" onclick="setMotion('animated')">Animated</button>
+      <button id="btn-static" onclick="setMotion('static')">Static Fallback</button>
+    </div>
+    <button class="replay-btn" onclick="replaySVGs()">Replay SVG Animations</button>
+  </div>
+</header>
+
+<nav class="nav-pills">
+  <a href="#cand-c" class="hi">★ C. Copperplate Signal (Animated Intaglio)</a>
+  <a href="#cand-a" class="hi">A. Engraved Identity (Portrait ASCII)</a>
+  <a href="#cand-b">B. Archival Monograph (Typography)</a>
+  <a href="#evolution">3-Way Evolution (v1 → v2 → v3)</a>
+  <a href="#banners">Redesigned Social Strip (4×1 / 2×2)</a>
+</nav>
+
+<main class="wrap">
+
+  <!-- CANDIDATE C: COPPERPLATE SIGNAL (ANIMATED COMPUTATIONAL ARTWORK) -->
+  <section id="cand-c" class="block">
+    <div class="section-head">
+      <h2>Candidate C — Copperplate Signal ★ (Animated Computational Intaglio)</h2>
+      <div class="meta-row">
+        <span class="tag copper">RECOMMENDED FLAGSHIP</span>
+        <span class="tag ok">318 KB GIF + 2.4 KB SVG</span>
+        <span class="tag ok">4×1 DESKTOP / 2×2 MOBILE BANNERS</span>
+      </div>
+    </div>
+    <p class="lead">
+      Restores the full dark obsidian, dark slate, warm ivory, and burnished copper atmosphere with minimal personal disclosure.
+      The right plate is a procedural intaglio crosshatch engraving rendered from your real photo and depth map, swept by a calm
+      3D depth-contour copper illumination wave that settles back into a sharp resting portrait. The left plate pairs refined serif hierarchy
+      with an authentic topographic signal trace extracted directly from your portrait's brow/nose relief profile.
+    </p>
+
+    <div class="gh-frame">
+      <div class="gh-header-bar"><span>github.com/Adibayuluthfiansyah</span><span>CANDIDATE C · COPPERPLATE SIGNAL</span></div>
+      <div class="gh-body">
+        <aside class="gh-sidebar">
+          <img class="gh-avatar" src="../inputs/source-photo.png" alt="Adibayu avatar" />
+          <div>
+            <div class="gh-name">Adibayu Luthfiansyah</div>
+            <div class="gh-handle">Adibayuluthfiansyah</div>
+            <p class="gh-bio">morn1ngst4r</p>
+          </div>
+        </aside>
+        <div class="gh-readme-box">
+          <div class="gh-readme-head">Adibayuluthfiansyah / README.md</div>
+          <div class="gh-readme-content">
+            <div class="c-split">
+              <div>
+                <img class="only-dark svg-replay" src="../assets/copperplate-v3/v3-c-plate-dark.svg" alt="Copperplate Signal Identity Plate Dark" />
+                <img class="only-light svg-replay" src="../assets/copperplate-v3/v3-c-plate-light.svg" alt="Copperplate Signal Identity Plate Light" />
+              </div>
+              <div>
+                <img class="only-anim" src="../assets/copperplate-v3/v3-c-copperplate-signal.gif" alt="Animated Copperplate Intaglio Portrait" />
+                <img class="only-static" src="../assets/copperplate-v3/v3-c-signal-static.png" alt="Static Copperplate Intaglio Portrait" />
+              </div>
+            </div>
+
+            <!-- Redesigned 4-Banner Navigation Strip (174x50 each -> 4x1 Desktop, 2x2 Mobile) -->
+            <div class="gh-banner-strip">
+              <a href="https://adibayuluthfiansyah.dev" target="_blank" rel="noopener">
+                <img class="only-dark" src="../assets/copperplate-v3/banner-v3-portfolio-dark.svg" alt="Portfolio" />
+                <img class="only-light" src="../assets/copperplate-v3/banner-v3-portfolio-light.svg" alt="Portfolio" />
+              </a><a href="https://www.linkedin.com/in/adibayuluthfiansyah/" target="_blank" rel="noopener">
+                <img class="only-dark" src="../assets/copperplate-v3/banner-v3-linkedin-dark.svg" alt="LinkedIn" />
+                <img class="only-light" src="../assets/copperplate-v3/banner-v3-linkedin-light.svg" alt="LinkedIn" />
+              </a><a href="https://instagram.com/adibayuluthfiansyah" target="_blank" rel="noopener">
+                <img class="only-dark" src="../assets/copperplate-v3/banner-v3-instagram-dark.svg" alt="Instagram" />
+                <img class="only-light" src="../assets/copperplate-v3/banner-v3-instagram-light.svg" alt="Instagram" />
+              </a><a href="mailto:adibayuluthfiansyah@gmail.com">
+                <img class="only-dark" src="../assets/copperplate-v3/banner-v3-email-dark.svg" alt="Email" />
+                <img class="only-light" src="../assets/copperplate-v3/banner-v3-email-light.svg" alt="Email" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CANDIDATE A: ENGRAVED IDENTITY (PORTRAIT-FOCUSED ASCII) -->
+  <section id="cand-a" class="block">
+    <div class="section-head">
+      <h2>Candidate A — Engraved Identity (Portrait-Focused Pure ASCII SVG)</h2>
+      <div class="meta-row">
+        <span class="tag copper">PURE VECTOR ASCII · 31 KB</span>
+        <span class="tag ok">104×62 4-LAYER INTAGLIO</span>
+        <span class="tag ok">STATIC-SAFE</span>
+      </div>
+    </div>
+    <p class="lead">
+      Upgraded 4-layer directional intaglio ASCII engraving: deep slate crosshatch gives the hair and shoulders sculptural presence against obsidian,
+      steel midtones carve the facial planes, warm ivory lifts the brow/cheek/nose, and burnished copper traces anatomical contours —
+      paired with editorial serif typography and the real portrait-derived signal trace.
+    </p>
+
+    <div class="gh-frame">
+      <div class="gh-header-bar"><span>github.com/Adibayuluthfiansyah</span><span>CANDIDATE A · ENGRAVED IDENTITY</span></div>
+      <div class="gh-body">
+        <aside class="gh-sidebar">
+          <img class="gh-avatar" src="../inputs/source-photo.png" alt="Adibayu avatar" />
+          <div>
+            <div class="gh-name">Adibayu Luthfiansyah</div>
+            <div class="gh-handle">Adibayuluthfiansyah</div>
+            <p class="gh-bio">morn1ngst4r</p>
+          </div>
+        </aside>
+        <div class="gh-readme-box">
+          <div class="gh-readme-head">Adibayuluthfiansyah / README.md</div>
+          <div class="gh-readme-content">
+            <img class="only-dark svg-replay" src="../assets/copperplate-v3/v3-a-engraved-dark.svg" alt="Candidate A Dark" />
+            <img class="only-light svg-replay" src="../assets/copperplate-v3/v3-a-engraved-light.svg" alt="Candidate A Light" />
+            <div class="gh-banner-strip">
+              <a href="https://adibayuluthfiansyah.dev" target="_blank" rel="noopener">
+                <img class="only-dark" src="../assets/copperplate-v3/banner-v3-portfolio-dark.svg" alt="Portfolio" />
+                <img class="only-light" src="../assets/copperplate-v3/banner-v3-portfolio-light.svg" alt="Portfolio" />
+              </a><a href="https://www.linkedin.com/in/adibayuluthfiansyah/" target="_blank" rel="noopener">
+                <img class="only-dark" src="../assets/copperplate-v3/banner-v3-linkedin-dark.svg" alt="LinkedIn" />
+                <img class="only-light" src="../assets/copperplate-v3/banner-v3-linkedin-light.svg" alt="LinkedIn" />
+              </a><a href="https://instagram.com/adibayuluthfiansyah" target="_blank" rel="noopener">
+                <img class="only-dark" src="../assets/copperplate-v3/banner-v3-instagram-dark.svg" alt="Instagram" />
+                <img class="only-light" src="../assets/copperplate-v3/banner-v3-instagram-light.svg" alt="Instagram" />
+              </a><a href="mailto:adibayuluthfiansyah@gmail.com">
+                <img class="only-dark" src="../assets/copperplate-v3/banner-v3-email-dark.svg" alt="Email" />
+                <img class="only-light" src="../assets/copperplate-v3/banner-v3-email-light.svg" alt="Email" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CANDIDATE B: ARCHIVAL MONOGRAPH (TYPOGRAPHY-FOCUSED) -->
+  <section id="cand-b" class="block">
+    <div class="section-head">
+      <h2>Candidate B — Archival Monograph (Typography-Focused)</h2>
+      <div class="meta-row">
+        <span class="tag ok">PURE SVG · 27 KB</span>
+        <span class="tag">MONUMENTAL SERIF + SCULPTURAL PORTRAIT</span>
+      </div>
+    </div>
+    <p class="lead">
+      Flips the hierarchy to monumental editorial typography on the left (68px roman serif + 40px italic surname + dark slate architectural rules +
+      minimal <code>systems · web</code> colophon) anchored by a tall, tightly framed dark ASCII portrait plate on the right.
+    </p>
+
+    <div class="gh-frame">
+      <div class="gh-header-bar"><span>github.com/Adibayuluthfiansyah</span><span>CANDIDATE B · ARCHIVAL MONOGRAPH</span></div>
+      <div class="gh-body">
+        <aside class="gh-sidebar">
+          <img class="gh-avatar" src="../inputs/source-photo.png" alt="Adibayu avatar" />
+          <div>
+            <div class="gh-name">Adibayu Luthfiansyah</div>
+            <div class="gh-handle">Adibayuluthfiansyah</div>
+            <p class="gh-bio">morn1ngst4r</p>
+          </div>
+        </aside>
+        <div class="gh-readme-box">
+          <div class="gh-readme-head">Adibayuluthfiansyah / README.md</div>
+          <div class="gh-readme-content">
+            <img class="only-dark svg-replay" src="../assets/copperplate-v3/v3-b-monograph-dark.svg" alt="Candidate B Dark" />
+            <img class="only-light svg-replay" src="../assets/copperplate-v3/v3-b-monograph-light.svg" alt="Candidate B Light" />
+            <div class="gh-banner-strip">
+              <a href="https://adibayuluthfiansyah.dev" target="_blank" rel="noopener">
+                <img class="only-dark" src="../assets/copperplate-v3/banner-v3-portfolio-dark.svg" alt="Portfolio" />
+                <img class="only-light" src="../assets/copperplate-v3/banner-v3-portfolio-light.svg" alt="Portfolio" />
+              </a><a href="https://www.linkedin.com/in/adibayuluthfiansyah/" target="_blank" rel="noopener">
+                <img class="only-dark" src="../assets/copperplate-v3/banner-v3-linkedin-dark.svg" alt="LinkedIn" />
+                <img class="only-light" src="../assets/copperplate-v3/banner-v3-linkedin-light.svg" alt="LinkedIn" />
+              </a><a href="https://instagram.com/adibayuluthfiansyah" target="_blank" rel="noopener">
+                <img class="only-dark" src="../assets/copperplate-v3/banner-v3-instagram-dark.svg" alt="Instagram" />
+                <img class="only-light" src="../assets/copperplate-v3/banner-v3-instagram-light.svg" alt="Instagram" />
+              </a><a href="mailto:adibayuluthfiansyah@gmail.com">
+                <img class="only-dark" src="../assets/copperplate-v3/banner-v3-email-dark.svg" alt="Email" />
+                <img class="only-light" src="../assets/copperplate-v3/banner-v3-email-light.svg" alt="Email" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-WAY EVOLUTION COMPARISON -->
+  <section id="evolution" class="block">
+    <div class="section-head">
+      <h2>3-Way Comparison — Original v1 vs. Rejected Pale v2 vs. Restored Dark v3</h2>
+      <div class="meta-row">
+        <span class="tag">VISUAL CRITIQUE AUDIT</span>
+      </div>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <h3>1. Original Direction E (v1)</h3>
+        <img src="../assets/dir-e-copperplate-dark.svg" alt="Original Direction E dark" />
+        <ul>
+          <li><strong>Keep:</strong> Rich dark obsidian + copper mood, engraving character, signal-trace motif.</li>
+          <li><strong>Fixed in v3:</strong> Removed fake <code>SPECIFICATION SHEET //</code>, <code>REV. 2026</code>, 3-line bio, C/BMKG disclosures.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>2. Rejected Minimal Pass (v2)</h3>
+        <img src="../previews/v2-a-light.png" alt="Rejected pale v2" />
+        <ul>
+          <li><strong>Why rejected:</strong> Over-stripped into pale beige; washed-out dark ASCII; lost architectural richness and dark flagship identity.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>3. Restored Dark Flagship (v3)</h3>
+        <img src="../previews/v3-a-dark.png" alt="Restored dark v3" />
+        <ul>
+          <li><strong>Result:</strong> Minimal copy, maximum intentional craftsmanship — rich 4-layer dark intaglio portrait, real portrait signal trace, refined serif/mono hierarchy.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- REDESIGNED SOCIAL BANNERS -->
+  <section id="banners" class="block">
+    <div class="section-head">
+      <h2>Redesigned Custom Obsidian Social Banners (174×50)</h2>
+      <div class="meta-row">
+        <span class="tag ok">4×1 DESKTOP STRIP</span>
+        <span class="tag ok">EXACT 2×2 MOBILE GRID</span>
+        <span class="tag">ZERO URLs / HANDLES</span>
+      </div>
+    </div>
+    <div class="card">
+      <p>
+        Each banner is <code>174×50px</code> (~1.1 KB): on GitHub desktop (830–896px), all 4 sit cleanly on one centered horizontal row (<code>720px</code> total);
+        on 390px mobile (~358px inner width), they wrap cleanly into <strong>two balanced rows of two</strong> (<code>354px</code> per row) with zero orphan 4th banner.
+        Toggle <strong>Mobile 390px</strong> in the top bar to verify live.
+      </p>
+      <div class="gh-banner-strip" style="margin-top:16px;">
+        <a href="https://adibayuluthfiansyah.dev" target="_blank" rel="noopener">
+          <img class="only-dark" src="../assets/copperplate-v3/banner-v3-portfolio-dark.svg" alt="Portfolio" />
+          <img class="only-light" src="../assets/copperplate-v3/banner-v3-portfolio-light.svg" alt="Portfolio" />
+        </a><a href="https://www.linkedin.com/in/adibayuluthfiansyah/" target="_blank" rel="noopener">
+          <img class="only-dark" src="../assets/copperplate-v3/banner-v3-linkedin-dark.svg" alt="LinkedIn" />
+          <img class="only-light" src="../assets/copperplate-v3/banner-v3-linkedin-light.svg" alt="LinkedIn" />
+        </a><a href="https://instagram.com/adibayuluthfiansyah" target="_blank" rel="noopener">
+          <img class="only-dark" src="../assets/copperplate-v3/banner-v3-instagram-dark.svg" alt="Instagram" />
+          <img class="only-light" src="../assets/copperplate-v3/banner-v3-instagram-light.svg" alt="Instagram" />
+        </a><a href="mailto:adibayuluthfiansyah@gmail.com">
+          <img class="only-dark" src="../assets/copperplate-v3/banner-v3-email-dark.svg" alt="Email" />
+          <img class="only-light" src="../assets/copperplate-v3/banner-v3-email-light.svg" alt="Email" />
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+  function setTheme(t) {
+    document.documentElement.setAttribute('data-gh-theme', t);
+    document.getElementById('btn-dark').classList.toggle('active', t === 'dark');
+    document.getElementById('btn-light').classList.toggle('active', t === 'light');
+  }
+  function setViewport(v) {
+    document.documentElement.setAttribute('data-viewport', v);
+    document.getElementById('btn-desktop').classList.toggle('active', v === 'desktop');
+    document.getElementById('btn-mobile').classList.toggle('active', v === 'mobile');
+  }
+  function setMotion(m) {
+    document.documentElement.setAttribute('data-motion', m);
+    document.getElementById('btn-anim').classList.toggle('active', m === 'animated');
+    document.getElementById('btn-static').classList.toggle('active', m === 'static');
+  }
+  function replaySVGs() {
+    const bust = Date.now();
+    document.querySelectorAll('img.svg-replay').forEach(img => {
+      const base = img.getAttribute('src').split('?')[0];
+      img.setAttribute('src', base + '?r=' + bust);
+    });
+  }
+</script>
+</body>
+</html>

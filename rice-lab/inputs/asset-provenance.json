@@ -1,0 +1,18 @@
+{
+  "source": "public/hero.webp",
+  "dimensions": {
+    "width": 432,
+    "height": 578
+  },
+  "headCentroid": {
+    "x": 0.517,
+    "y": 0.417
+  },
+  "method": "Reproducible multi-cue estimated 2.5D relief (perimeter background segmentation + anatomical dome prior + multi-scale shading relief + Sobel contour extraction). Not a LiDAR/photogrammetry 3D scan.",
+  "derivatives": [
+    "public/recon/hero-depth.png",
+    "public/recon/hero-edges.png",
+    "public/recon/hero-mask.png",
+    "public/recon/hero-graded.webp"
+  ]
+}

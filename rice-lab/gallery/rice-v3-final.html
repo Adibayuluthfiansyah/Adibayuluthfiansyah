@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" data-vp="desktop">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MORN1NGST4R — Omarchy Fullstack Final Preview</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #07090d; color: #e6edf3; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .bar {
+    position: sticky; top: 0; z-index: 20; background: rgba(7,9,13,.94); backdrop-filter: blur(10px);
+    border-bottom: 1px solid #262024; padding: 12px 24px; font-family: "Fira Code", monospace; font-size: 13px;
+    display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+  }
+  .controls { display: flex; gap: 8px; }
+  button {
+    font-family: "Fira Code", monospace; font-size: 11px; padding: 6px 12px; cursor: pointer;
+    background: #0e1218; color: #c9d1d9; border: 1px solid #30363d; border-radius: 5px;
+  }
+  button.active { background: #e6edf3; color: #07090d; font-weight: 600; }
+  button.replay { border-color: #c9534b; color: #e87a72; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px 64px; }
+  .gh {
+    border: 1px solid #30363d; border-radius: 6px; background: #0d1117; overflow: hidden;
+    margin: 0 auto; max-width: 896px; transition: max-width .2s ease;
+  }
+  html[data-vp="mobile"] .gh { max-width: 390px; }
+  .gh-top { padding: 9px 16px; border-bottom: 1px solid #30363d; font-family: "Fira Code", monospace; font-size: 11.5px; color: #8d96a0; display: flex; justify-content: space-between; }
+  .md { padding: 24px; text-align: center; }
+  html[data-vp="mobile"] .md { padding: 12px; }
+  .md p { margin: 0 0 12px; line-height: 0; }
+  .md p:last-child { margin-bottom: 0; }
+  .md img { max-width: 100%; height: auto; display: inline-block; vertical-align: middle; margin: 2px 3px; }
+  .md a { display: inline-block; text-decoration: none; }
+  html[data-vp="mobile"] .md p:last-child a { max-width: calc(50% - 8px); }
+  html[data-vp="mobile"] .md p:last-child img { width: 100% !important; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div><strong>M O R N 1 N G S T 4 R // FULLSTACK FINAL PREVIEW</strong> <span style="color:#d96259; font-size:11px; margin-left:8px;">Animated · 800px Zero-Wrap Grid</span></div>
+  <div class="controls">
+    <button id="b-desk" class="active" onclick="setVp('desktop')">Desktop 896px</button>
+    <button id="b-mob" onclick="setVp('mobile')">Mobile 390px</button>
+    <button class="replay" onclick="replay()">↻ Replay Animation</button>
+  </div>
+</header>
+<main class="wrap">
+  <div class="gh">
+    <div class="gh-top"><span>Adibayuluthfiansyah / README.md</span><span>Exact GitHub Width</span></div>
+    <div class="md">
+      <p><img id="hero" src="../rice-v3-final/omarchy-hero.svg" width="800" alt="MORN1NGST4R — Adibayu Luthfiansyah Setyawan · Fullstack Developer" /></p>
+      <p>
+        <a href="https://adibayuluthfiansyah.dev"><img class="bg-img" data-src="../rice-v3-final/omarchy-badge-portfolio.svg" src="../rice-v3-final/omarchy-badge-portfolio.svg" width="186" alt="Portfolio" /></a>
+        <a href="https://www.linkedin.com/in/adibayuluthfiansyah/"><img class="bg-img" data-src="../rice-v3-final/omarchy-badge-linkedin.svg" src="../rice-v3-final/omarchy-badge-linkedin.svg" width="186" alt="LinkedIn" /></a>
+        <a href="https://instagram.com/adibayuluthfiansyah"><img class="bg-img" data-src="../rice-v3-final/omarchy-badge-instagram.svg" src="../rice-v3-final/omarchy-badge-instagram.svg" width="186" alt="Instagram" /></a>
+        <a href="mailto:adibayuluthfiansyah@gmail.com"><img class="bg-img" data-src="../rice-v3-final/omarchy-badge-email.svg" src="../rice-v3-final/omarchy-badge-email.svg" width="186" alt="Email" /></a>
+      </p>
+    </div>
+  </div>
+</main>
+<script>
+  function setVp(v) {
+    document.documentElement.setAttribute('data-vp', v);
+    document.getElementById('b-desk').classList.toggle('active', v === 'desktop');
+    document.getElementById('b-mob').classList.toggle('active', v === 'mobile');
+  }
+  function replay() {
+    const t = Date.now();
+    document.getElementById('hero').src = '../rice-v3-final/omarchy-hero.svg?r=' + t;
+    document.querySelectorAll('.bg-img').forEach(el => el.src = el.dataset.src + '?r=' + t);
+  }
+</script>
+</body>
+</html>

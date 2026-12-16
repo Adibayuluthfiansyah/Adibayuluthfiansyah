@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="124" viewBox="0 0 880 124" role="img" aria-label="Morn1ngst4r — Spatial Relief Sculpture Header">
+  <style>
+    .bg { fill: #F4F6F8; }
+    .rule { stroke: #D0D7E0; stroke-width: 1; }
+    .ink { fill: #12151C; }
+    .muted { fill: #566070; }
+    .cyan { fill: #1B6AC9; }
+    .amber { fill: #B57612; }
+    .disp { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 700; letter-spacing: 0.08em; }
+    .mono { font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <rect class="bg" width="880" height="124"/>
+  <rect x="0.5" y="0.5" width="879" height="123" fill="none" class="rule"/>
+  <text x="28" y="32" class="mono cyan" font-size="10.5">AXIS Z // 5-STRATA DEPTH RELIEF</text>
+  <text x="852" y="32" class="mono muted" font-size="10.5" text-anchor="end">PONTIANAK · ID · 0.0263°S 109.3425°E</text>
+  <text x="440" y="78" class="disp ink" font-size="36" text-anchor="middle">MORN1NGST4R</text>
+  <text x="440" y="104" class="mono muted" font-size="12" text-anchor="middle">Adibayu Luthfiansyah Setyawan  —  Systems, Full-Stack &amp; Web Security</text>
+  <rect class="amber" x="28" y="116" width="44" height="2"/>
+  <rect class="cyan" x="808" y="116" width="44" height="2"/>
+</svg>
